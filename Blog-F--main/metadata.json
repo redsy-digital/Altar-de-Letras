@@ -1,0 +1,6 @@
+{
+  "name": "Altar de Letras",
+  "description": "Blog e plataforma literária cristã de Fernando Cussetukula. Palavras que aproximam almas de Deus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
